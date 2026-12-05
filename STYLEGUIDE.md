@@ -4,6 +4,8 @@ The brutalist design system behind [haessr.dev](https://haessr.dev): black and w
 
 > Built from the code of `haessr/haessr.github.io` (commit `e591ff7`): `_sass/tale.scss` and the `<style>` block in `_pages/about.md`. Values are the site's own, with two kinds of change, flagged where they appear: **unified**, when the site uses two nearly identical values, and **fixed**, when the original misses the minimum contrast.
 
+The site now applies this guide: its styles live in `_sass/brutalist/`. Notes marked **fixed**, **unified** or "on the site" describe the code before that refactor.
+
 Browsable version with live previews: [Haess Builds artifact](https://claude.ai/artifact/3n56mLBtafcytfqZEpN3tx) (private until you share it).
 
 ## Principles
@@ -36,7 +38,7 @@ Browsable version with live previews: [Haess Builds artifact](https://claude.ai/
 
 ## Typography
 
-- Family: `--font-mono` = "Space Mono", falling back to ui-monospace and monospace. Load it from Google Fonts with weights 400 and 700, regular and italic, **on every page** (today the site only loads it on About).
+- Family: `--font-mono` = "Space Mono", falling back to ui-monospace and monospace. Load it from Google Fonts with weights 400 and 700, regular and italic, **on every page**.
 - Scale: `display` 32px · `heading` 28px · `title` 20px · `card-title` 16px · `body` 16px/1.8 · `body-sm` 15px/1.6 · `small` 14px/1.4 · `caption` 13px italic · `label` 11px bold.
 - Titles (`display` through `card-title`) and `label` are always uppercase and 700. Body copy is 400 and never uppercase.
 - A monospace face is wide and dense: body text needs a line height of 1.6–1.8 and a max width of `width-read` (720px).

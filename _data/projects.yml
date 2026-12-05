@@ -17,7 +17,7 @@
   hidden: false
   type: product
   status: wip
-  tagline: "Plan hangouts like it’s 2025."
+  tagline: "Plan hangouts without the back-and-forth."
   description: >
     Syncs Google Calendars to help groups find common availability. Built in Rails + HOTWIRE.
   tech:

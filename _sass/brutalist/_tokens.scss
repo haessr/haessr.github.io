@@ -1,0 +1,42 @@
+// Design tokens. See STYLEGUIDE.md.
+:root {
+  --ink: #000000;
+  --paper: #ffffff;
+  --ink-body: #111111;
+  --ink-meta: #333333;
+  --ink-muted: #555555;
+  --surface-hover: #f2f2f2;
+  --status-live: #16a34a;
+  --status-wip: #facc15;
+  --status-beta: #3b82f6;
+  --status-archived: #9ca3af;
+  --status-experimental: #a855f7;
+  --status-v2: #4b5563;
+  --status-refactor: #f97316;
+  --type-client: #0ea5e9;
+  --type-open-source: #10b981;
+  --type-personal: #d946ef;
+  --type-product: var(--ink);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-none: 0;
+  --radius-pill: 9999px;
+  --shadow-sticker: 2px 2px 0 #000000;
+  --shadow-lift: 0 0 0 2px #000000;
+  --border-width: 2px;
+  --border-hairline: 1px;
+  --width-read: 720px;
+  --width-landing: 700px;
+  --width-page: 960px;
+  --card-min: 260px;
+  --tilt-sticker: -2deg;
+
+  --font-mono: "Space Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}

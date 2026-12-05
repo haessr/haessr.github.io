@@ -4,9 +4,6 @@ description: Software Engineer
 baseurl:        ""
 url:            "https://haessr.dev"
 
-# Google Analytics
-google_analytics: UA—XXXXXXXX-X
-
 # Author
 author:
   name:         Haess Romani
@@ -27,6 +24,9 @@ social:
     - https://github.com/haessr
     - https://x.com/haessr
     - https://www.youtube.com/@haessbuilds
+
+# Analytics: set your GoatCounter site code to enable it
+goatcounter:
 
 # Build settings
 markdown:       kramdown
@@ -52,9 +52,6 @@ paginate:       5
 
 # Excludes
 exclude: [ Gemfile, Gemfile.lock, tale.gemspec, STYLEGUIDE.md ]
-
-# Disqus (Set to your disqus id)
-disqus:         jekyll-tale
 
 collections:
   projects:

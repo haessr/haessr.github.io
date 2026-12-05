@@ -1,0 +1,8 @@
+{% for link in site.social.links %}
+  {% if link contains "linkedin.com" %}{% assign label = "LinkedIn" %}
+  {% elsif link contains "github.com" %}{% assign label = "GitHub" %}
+  {% elsif link contains "youtube.com" %}{% assign label = "YouTube" %}
+  {% elsif link contains "//x.com" %}{% assign label = "X" %}
+  {% else %}{% assign label = link | remove: "https://" %}{% endif %}
+  <a href="{{ link }}" target="_blank" rel="noopener" class="button">{{ label }}</a>
+{% endfor %}

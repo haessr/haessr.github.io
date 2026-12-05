@@ -1,0 +1,19 @@
+.pagination {
+  position: relative;
+  padding: var(--space-8) 0 var(--space-4);
+  border-top: var(--border-width) solid var(--ink);
+  text-align: center;
+}
+
+.pagination .arrow {
+  position: absolute;
+  text-decoration: none;
+}
+
+.pagination .left {
+  left: 0;
+}
+
+.pagination .right {
+  right: 0;
+}

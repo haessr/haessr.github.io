@@ -1,0 +1,52 @@
+.post {
+  max-width: var(--width-read);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-4);
+}
+
+.post-info {
+  margin-bottom: var(--space-8);
+  color: var(--ink-meta);
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.post-title {
+  margin-bottom: var(--space-2);
+  font-size: 32px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.post-line {
+  height: var(--border-width);
+  margin-bottom: var(--space-8);
+  background: var(--ink);
+}
+
+.post-content {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.post-content h2,
+.post-content h3 {
+  margin: var(--space-8) 0 var(--space-2);
+  text-transform: uppercase;
+}
+
+.post-content a {
+  font-weight: 700;
+}
+
+.post-content a:hover {
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.post-content img {
+  margin: 0 auto var(--space-2);
+}

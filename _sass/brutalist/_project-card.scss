@@ -1,0 +1,74 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(var(--card-min), 1fr));
+  gap: var(--space-8);
+}
+
+.project-card {
+  position: relative;
+  padding: var(--space-4);
+  border: var(--border-width) solid var(--ink);
+  background: var(--paper);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+  box-shadow: var(--shadow-lift);
+  transform: scale(1.01);
+}
+
+.project-card .status-badge {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+}
+
+.project-title {
+  margin: 0 0 var(--space-1);
+  padding-right: 96px; // room for the status badge
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.project-tagline {
+  margin: 0 0 var(--space-2);
+  color: var(--ink-muted);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.project-description summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.project-description p {
+  margin: var(--space-2) 0 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+}
+
+.tech-stack img {
+  width: 22px;
+  height: 22px;
+}
+
+.project-link {
+  margin-right: var(--space-3);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.project-link:hover {
+  text-decoration: none;
+}

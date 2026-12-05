@@ -1,0 +1,18 @@
+.button {
+  display: inline-block;
+  padding: 0.5em 1.25em;
+  border: var(--border-width) solid var(--ink);
+  border-radius: var(--radius-none);
+  background: var(--ink);
+  color: var(--paper);
+  font: 700 15px/1.5 var(--font-mono);
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.button:hover {
+  background: var(--paper);
+  color: var(--ink);
+}

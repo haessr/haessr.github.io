@@ -2,26 +2,20 @@
 layout: default
 ---
 
+{% assign visible_posts = site.posts | where_exp: "post", "post.hidden != true" %}
 <div class="catalogue">
-  {% for post in site.posts %} {% if post.sticky %} {% include
-  catalogue_item.html sticky='true' %} {% endif %} {% endfor %} {% for post in
-  paginator.posts %} {% include catalogue_item.html %} {% endfor %}
+  <h1 class="visually-hidden">Posts</h1>
+  {% for post in visible_posts %}{% if post.sticky %}{% include catalogue_item.html sticky='true' %}{% endif %}{% endfor %}
+  {% for post in paginator.posts %}{% unless post.hidden or post.sticky %}{% include catalogue_item.html %}{% endunless %}{% endfor %}
+  {% if visible_posts.size == 0 %}<p>No posts yet.</p>{% endif %}
 </div>
 
 <div class="pagination">
   {% if paginator.previous_page %}
-  <a
-    href="{{ paginator.previous_page_path | prepend: site.baseurl }}"
-    class="left arrow"
-    >&#8592;</a
-  >
-  {% endif %} {% if paginator.next_page %}
-  <a
-    href="{{ paginator.next_page_path | prepend: site.baseurl }}"
-    class="right arrow"
-    >&#8594;</a
-  >
+  <a href="{{ paginator.previous_page_path | prepend: site.baseurl }}" class="left arrow">&#8592;</a>
   {% endif %}
-
+  {% if paginator.next_page %}
+  <a href="{{ paginator.next_page_path | prepend: site.baseurl }}" class="right arrow">&#8594;</a>
+  {% endif %}
   <span>{{ paginator.page }}</span>
 </div>
