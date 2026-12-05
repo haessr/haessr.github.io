@@ -1,0 +1,26 @@
+.landing {
+  max-width: var(--width-landing);
+  margin: var(--space-8) auto;
+  padding: 0 var(--space-4) var(--space-8);
+  border-bottom: var(--border-width) solid var(--ink);
+  text-align: center;
+}
+
+.landing-title {
+  margin-bottom: var(--space-2);
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+.landing-subtitle,
+.landing-tagline {
+  margin-bottom: var(--space-4);
+  line-height: 1.6;
+}
+
+.landing-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4);
+}

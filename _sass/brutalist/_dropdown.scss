@@ -1,0 +1,42 @@
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 99;
+  display: none;
+  flex-direction: column;
+  min-width: 100%;
+  background: var(--paper);
+  border: var(--border-width) solid var(--ink);
+}
+
+.dropdown:hover .dropdown-options,
+.dropdown:focus-within .dropdown-options {
+  display: flex;
+}
+
+.dropdown-options a {
+  padding: var(--space-2) var(--space-4);
+  border-top: var(--border-hairline) solid var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.dropdown-options a:first-child {
+  border-top: 0;
+}
+
+.dropdown-options a:hover,
+.dropdown-options a:focus-visible {
+  background: var(--ink);
+  color: var(--paper);
+  outline: none;
+}
