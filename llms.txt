@@ -1,0 +1,32 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# {{ site.author.name }}
+
+> {{ site.author.name }} is a {{ site.author.job_title }} based in {{ site.author.location }}, open to remote opportunities worldwide. Builds products mostly with Ruby on Rails and Hotwire. This site ({{ site.title }}) is a portfolio and a blog.
+
+## About
+
+- [About {{ site.author.name }}]({{ "/about/" | absolute_url }}): who Haess is, links to profiles, CV downloads and current projects.
+- [CV (English)]({{ site.author.cv.en }}): résumé as a downloadable file.
+- [CV (Spanish)]({{ site.author.cv.es }}): résumé in Spanish.
+
+## Projects
+{% for project in site.data.projects %}{% unless project.hidden %}
+- {% if project.url %}[{{ project.title }}]({{ project.url }}){% else %}{{ project.title }}{% endif %}: {{ project.description | strip | strip_newlines }} Status: {{ project.status }}. Stack: {{ project.tech | join: ", " }}.{% if project.github %} Code: {{ project.github }}{% endif %}{% endunless %}{% endfor %}
+
+Machine-readable list: [projects.json]({{ "/projects.json" | absolute_url }})
+{% assign visible_posts = site.posts | where_exp: "post", "post.hidden != true" %}{% if visible_posts.size > 0 %}
+## Posts
+{% for post in visible_posts %}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines | strip }} ({{ post.date | date: "%Y-%m-%d" }}){% endfor %}
+{% endif %}
+## Profiles
+
+{% for link in site.social.links %}- {{ link }}
+{% endfor %}
+## Optional
+
+- [RSS feed]({{ "/feed.xml" | absolute_url }}): all posts with full content.
+- [Sitemap]({{ "/sitemap.xml" | absolute_url }})

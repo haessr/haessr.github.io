@@ -12,6 +12,21 @@ author:
   name:         Haess Romani
   url:          "https://haessr.dev"
   email:        hromaza@gmail.com
+  job_title:    Software Engineer
+  location:     Spain
+  knows_about:  [Ruby on Rails, Hotwire, PostgreSQL, React, Firebase]
+  cv:
+    en:         "https://drive.google.com/uc?export=download&id=1LD9Ozwb3xhGbOJq9AitEscMHgINIa8Rn"
+    es:         "https://drive.google.com/uc?export=download&id=1HVwXTL1PvkUyoqC8hxqqNCWApodUg6ZX"
+
+# Social profiles (used by jekyll-seo-tag, llms.txt and the Person schema)
+social:
+  name:         Haess Romani
+  links:
+    - https://www.linkedin.com/in/haessr
+    - https://github.com/haessr
+    - https://x.com/haessr
+    - https://www.youtube.com/@haessbuilds
 
 # Build settings
 markdown:       kramdown
@@ -28,6 +43,7 @@ plugins:
   - jekyll-feed
   - jekyll-paginate
   - jekyll-seo-tag
+  - jekyll-sitemap
   # - jemoji #Uncomment this to allow emoji in your post
 
 # Permalinks

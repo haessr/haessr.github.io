@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /robots.txt
+---
+# Humans, search engines and AI agents are all welcome.
+User-agent: *
+Allow: /
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}
