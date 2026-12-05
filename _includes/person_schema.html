@@ -1,0 +1,12 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.author.name | jsonify }},
+  "url": {{ site.author.url | jsonify }},
+  "jobTitle": {{ site.author.job_title | jsonify }},
+  "address": { "@type": "PostalAddress", "addressCountry": "ES" },
+  "knowsAbout": {{ site.author.knows_about | jsonify }},
+  "sameAs": {{ site.social.links | jsonify }}
+}
+</script>
