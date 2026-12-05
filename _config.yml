@@ -51,7 +51,7 @@ permalink:      /:year-:month-:day/:title
 paginate:       5
 
 # Excludes
-exclude: [ Gemfile, Gemfile.lock, tale.gemspec ]
+exclude: [ Gemfile, Gemfile.lock, tale.gemspec, STYLEGUIDE.md ]
 
 # Disqus (Set to your disqus id)
 disqus:         jekyll-tale
