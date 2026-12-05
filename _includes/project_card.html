@@ -1,0 +1,20 @@
+<div class="project-card">
+  <span class="status-badge status-{{ include.project.status | downcase }}">{{ include.project.status }}</span>
+  <h2 class="project-title">{{ include.project.title }}</h2>
+  <p class="project-tagline">"{{ include.project.tagline }}"</p>
+  <details class="project-description">
+    <summary>View Description</summary>
+    <p>{{ include.project.description }}</p>
+  </details>
+  <div class="tech-stack">
+    {% for tech in include.project.tech %}
+    <img src="https://cdn.simpleicons.org/{{ tech }}/000000" alt="{{ tech | capitalize }}">
+    {% endfor %}
+  </div>
+  {% if include.project.url or include.project.github %}
+  <div class="project-links">
+    {% if include.project.url %}<a href="{{ include.project.url }}" class="project-link" target="_blank" rel="noopener">🌐 View Live</a>{% endif %}
+    {% if include.project.github %}<a href="{{ include.project.github }}" class="project-link" target="_blank" rel="noopener">GitHub →</a>{% endif %}
+  </div>
+  {% endif %}
+</div>
