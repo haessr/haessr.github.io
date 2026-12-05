@@ -4,9 +4,6 @@ title: "About"
 permalink: /about/
 ---
 
-<!-- Google Fonts: Space Mono for brutalist aesthetic -->
-<link href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap" rel="stylesheet">
-
 <style>
   .about-container {
     font-family: 'Space Mono', monospace;

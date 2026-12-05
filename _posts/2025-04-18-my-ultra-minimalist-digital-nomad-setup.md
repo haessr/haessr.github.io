@@ -7,6 +7,8 @@ tags: [setup]
 excerpt_separator: <!--more-->
 sticky: true
 hidden: true
+draft: true # keeps it out of the RSS feed
+sitemap: false
 ---
 
 Step right up for a peek at my “office” — which alternates between a coffee shop, an Airbnb desk, and the occasional palm-shaded hammock. <!--more-->Spoiler: it’s delightfully low-maintenance.
